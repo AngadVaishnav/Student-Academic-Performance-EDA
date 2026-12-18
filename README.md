@@ -1,5 +1,3 @@
-# student_study_habits_ai_impact
-
 # Student Academic Performance & AI Usage Analysis
 
 ## Project Overview
